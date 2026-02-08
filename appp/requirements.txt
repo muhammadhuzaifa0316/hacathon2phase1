@@ -1,0 +1,2 @@
+# Minimal requirements for console todo application
+# Using only Python standard library as per constraints
